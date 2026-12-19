@@ -2,13 +2,19 @@
 
 **Software Development Engineer at Amazon** · Seattle, WA · [LinkedIn](https://www.linkedin.com/in/rishabagg07/) · [Email](mailto:aggarwalrishab07@gmail.com)
 
-I like building tools that let people handle recurring tasks themselves. I’ve worked on both sides of that problem, from the APIs that connect systems to the interfaces people use every day.
+I build backend services for Amazon’s gifting and gift card experiences. My work spans API design, data migrations, and reliability during peak shopping periods.
 
-## At Amazon
+## Amazon highlights
 
-I joined Amazon as a software engineering intern in summer 2023 and returned as a full-time SDE in **June 2024**.
+**Software Development Engineer · June 2024 – present**
 
-During my internship, I built the frontend and backend of a self-service tool that gave my team one place to create, edit, and remove alerts. The team’s **alert response time improved by 30%**.
+- **Gift delivery experience** · Led backend design and launch for a feature that lets recipients open a shared link to read a gift message and track their package without signing in.
+- **Gift card auto-reload** · Built a new service on Amazon DynamoDB and compared its behavior with the legacy system during migration. Used optimistic locking to guard against duplicate charges.
+- **Release reliability** · Traced failures that unit tests missed to Spring configuration issues. Built an end-to-end order test and designed a broader integration testing strategy.
+
+**Software Engineering Intern · Summer 2023**
+
+Built a self-service alert manager that helped reduce the team’s **alert response time by 30%**.
 
 ## Selected projects
 
